@@ -1,6 +1,6 @@
 {
  "versao": 2,
- "atualizado": "07/12/2026",
+ "atualizado": "08/12/2026",
  "cepea_mensal": {
   "fonte": "Cepea/Esalq, via Notícias Agrícolas (cotação do último dia útil de cada mês)",
   "links": {
@@ -155,21 +155,21 @@
    ]
   ],
   "ultimo": {
-   "data": "04/12/2026",
-   "industria": 26.23,
-   "industria_var": "-1,54%",
-   "pera": 30.37,
-   "pera_var": "-0,10%",
+   "data": "07/12/2026",
+   "industria": 27.0,
+   "industria_var": "+2,94%",
+   "pera": 30.46,
+   "pera_var": "+0,30%",
    "recente": {
     "industria": {
-     "data": "04/12/2026",
-     "valor": 26.23,
-     "var": "-1,54%"
+     "data": "07/12/2026",
+     "valor": 27.0,
+     "var": "+2,94%"
     },
     "pera": {
-     "data": "04/12/2026",
-     "valor": 30.37,
-     "var": "-0,10%"
+     "data": "07/12/2026",
+     "valor": 30.46,
+     "var": "+0,30%"
     }
    }
   }
@@ -374,105 +374,105 @@
     "Gde (11-12 DZ)",
     "Campinas/SP",
     2.2,
-    "04/12/2026"
+    "07/12/2026"
    ],
    [
     "Laranja pera",
     "Extra",
     "Belo Horizonte/MG",
     2.25,
-    "04/12/2026"
+    "07/12/2026"
    ],
    [
     "Laranja pera",
     "13 a 15 DZ",
     "Ceagesp/SP",
     1.79,
-    "04/12/2026"
+    "07/12/2026"
    ],
    [
     "Limão tahiti",
     "Extra",
     "Campinas/SP",
     8.5,
-    "04/12/2026"
+    "07/12/2026"
    ],
    [
     "Limão tahiti",
     "Especial",
     "Campinas/SP",
     7.0,
-    "04/12/2026"
+    "07/12/2026"
    ],
    [
     "Limão tahiti",
     "Primeira",
     "Campinas/SP",
     4.0,
-    "04/12/2026"
+    "07/12/2026"
    ],
    [
     "Limão tahiti",
     "Extra",
     "Belo Horizonte/MG",
     4.0,
-    "04/12/2026"
+    "07/12/2026"
    ],
    [
     "Limão tahiti",
     "Especial",
     "Belo Horizonte/MG",
-    3.0,
-    "01/12/2026"
+    2.5,
+    "07/12/2026"
    ],
    [
     "Limão tahiti",
     "15 a 18 DZ",
     "Ceagesp/SP",
     5.32,
-    "04/12/2026"
+    "07/12/2026"
    ],
    [
     "Limão tahiti",
     "21 a 27 DA",
     "Ceagesp/SP",
     3.99,
-    "04/12/2026"
+    "07/12/2026"
    ],
    [
     "Limão tahiti",
     "Acima de 31 DZ",
     "Ceagesp/SP",
     2.26,
-    "04/12/2026"
+    "07/12/2026"
    ],
    [
     "Tangerina murcott",
     "Murcott",
     "Campinas/SP",
     5.0,
-    "04/12/2026"
+    "07/12/2026"
    ],
    [
     "Tangerina murcott",
     "Graúda",
     "Belo Horizonte/MG",
-    4.0,
-    "04/12/2026"
+    9.33,
+    "07/12/2026"
    ],
    [
     "Tangerina murcott",
     "03 a 04 DZ",
     "Ceagesp/SP",
     4.95,
-    "04/12/2026"
+    "07/12/2026"
    ],
    [
     "Tangerina ponkan",
     "Graúda",
     "Belo Horizonte/MG",
     6.66,
-    "04/12/2026"
+    "07/12/2026"
    ],
    [
     "Tangerina ponkan",
@@ -485,50 +485,50 @@
     "Abacate",
     "Avocado",
     "Campinas/SP",
-    16.2,
-    "04/12/2026"
+    20.0,
+    "07/12/2026"
    ],
    [
     "Abacate",
     "Breda",
     "Campinas/SP",
     6.0,
-    "04/12/2026"
+    "07/12/2026"
    ],
    [
     "Abacate",
     "Avocado/Hass/Fuerte A",
     "Ceagesp/SP",
     18.64,
-    "04/12/2026"
+    "07/12/2026"
    ],
    [
     "Abacate",
     "Breda (Boca 8 a 11)",
     "Ceagesp/SP",
     8.17,
-    "04/12/2026"
+    "07/12/2026"
    ],
    [
     "Mamão formosa",
     "Extra",
     "Campinas/SP",
-    7.5,
-    "04/12/2026"
+    7.0,
+    "07/12/2026"
    ],
    [
     "Mamão formosa",
     "Extra",
     "Belo Horizonte/MG",
-    4.44,
-    "04/12/2026"
+    3.88,
+    "07/12/2026"
    ],
    [
     "Mamão formosa",
     "05 a 09 frutos",
     "Ceagesp/SP",
     7.2,
-    "04/12/2026"
+    "07/12/2026"
    ]
   ]
  },
