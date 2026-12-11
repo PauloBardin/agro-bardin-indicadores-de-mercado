@@ -1,6 +1,6 @@
 {
  "versao": 2,
- "atualizado": "10/12/2026",
+ "atualizado": "11/12/2026",
  "cepea_mensal": {
   "fonte": "Cepea/Esalq, via Notícias Agrícolas (cotação do último dia útil de cada mês)",
   "links": {
@@ -155,21 +155,21 @@
    ]
   ],
   "ultimo": {
-   "data": "09/12/2026",
-   "industria": 27.0,
-   "industria_var": "+0,00%",
-   "pera": 30.28,
-   "pera_var": "-0,59%",
+   "data": "10/12/2026",
+   "industria": 27.91,
+   "industria_var": "+3,37%",
+   "pera": 30.02,
+   "pera_var": "-0,86%",
    "recente": {
     "industria": {
-     "data": "09/12/2026",
-     "valor": 27.0,
-     "var": "+0,00%"
+     "data": "10/12/2026",
+     "valor": 27.91,
+     "var": "+3,37%"
     },
     "pera": {
-     "data": "09/12/2026",
-     "valor": 30.28,
-     "var": "-0,59%"
+     "data": "10/12/2026",
+     "valor": 30.02,
+     "var": "-0,86%"
     }
    }
   }
@@ -374,105 +374,105 @@
     "Gde (11-12 DZ)",
     "Campinas/SP",
     2.2,
-    "09/12/2026"
+    "10/12/2026"
    ],
    [
     "Laranja pera",
     "Extra",
     "Belo Horizonte/MG",
     2.25,
-    "09/12/2026"
+    "10/12/2026"
    ],
    [
     "Laranja pera",
     "13 a 15 DZ",
     "Ceagesp/SP",
     1.72,
-    "09/12/2026"
+    "10/12/2026"
    ],
    [
     "Limão tahiti",
     "Extra",
     "Campinas/SP",
     5.0,
-    "09/12/2026"
+    "10/12/2026"
    ],
    [
     "Limão tahiti",
     "Especial",
     "Campinas/SP",
     3.5,
-    "09/12/2026"
+    "10/12/2026"
    ],
    [
     "Limão tahiti",
     "Primeira",
     "Campinas/SP",
     2.75,
-    "09/12/2026"
+    "10/12/2026"
    ],
    [
     "Limão tahiti",
     "Extra",
     "Belo Horizonte/MG",
     4.0,
-    "09/12/2026"
+    "10/12/2026"
    ],
    [
     "Limão tahiti",
     "Especial",
     "Belo Horizonte/MG",
     2.5,
-    "09/12/2026"
+    "10/12/2026"
    ],
    [
     "Limão tahiti",
     "15 a 18 DZ",
     "Ceagesp/SP",
     4.69,
-    "09/12/2026"
+    "10/12/2026"
    ],
    [
     "Limão tahiti",
     "21 a 27 DA",
     "Ceagesp/SP",
     3.37,
-    "09/12/2026"
+    "10/12/2026"
    ],
    [
     "Limão tahiti",
     "Acima de 31 DZ",
     "Ceagesp/SP",
     1.91,
-    "09/12/2026"
+    "10/12/2026"
    ],
    [
     "Tangerina murcott",
     "Murcott",
     "Campinas/SP",
     5.0,
-    "09/12/2026"
+    "10/12/2026"
    ],
    [
     "Tangerina murcott",
     "Graúda",
     "Belo Horizonte/MG",
     9.33,
-    "09/12/2026"
+    "10/12/2026"
    ],
    [
     "Tangerina murcott",
     "03 a 04 DZ",
     "Ceagesp/SP",
     3.31,
-    "09/12/2026"
+    "10/12/2026"
    ],
    [
     "Tangerina ponkan",
     "Graúda",
     "Belo Horizonte/MG",
     6.66,
-    "09/12/2026"
+    "10/12/2026"
    ],
    [
     "Tangerina ponkan",
@@ -486,49 +486,49 @@
     "Avocado",
     "Campinas/SP",
     20.0,
-    "09/12/2026"
+    "10/12/2026"
    ],
    [
     "Abacate",
     "Breda",
     "Campinas/SP",
     6.0,
-    "09/12/2026"
+    "10/12/2026"
    ],
    [
     "Abacate",
     "Avocado/Hass/Fuerte A",
     "Ceagesp/SP",
     18.53,
-    "09/12/2026"
+    "10/12/2026"
    ],
    [
     "Abacate",
     "Breda (Boca 8 a 11)",
     "Ceagesp/SP",
     8.62,
-    "09/12/2026"
+    "10/12/2026"
    ],
    [
     "Mamão formosa",
     "Extra",
     "Campinas/SP",
     7.0,
-    "09/12/2026"
+    "10/12/2026"
    ],
    [
     "Mamão formosa",
     "Extra",
     "Belo Horizonte/MG",
     3.88,
-    "09/12/2026"
+    "10/12/2026"
    ],
    [
     "Mamão formosa",
     "05 a 09 frutos",
     "Ceagesp/SP",
     6.83,
-    "09/12/2026"
+    "10/12/2026"
    ]
   ]
  },
@@ -565,6 +565,14 @@
     "fonte": "Fundecitrus, 10/09/2026, via Forbes Agro",
     "link": "https://forbes.com.br/forbes-agro/2026/09/fundecitrus-eleva-projecao-de-safra-de-laranja-de-sp-e-mg/",
     "data": "10/09/2026"
+   },
+   {
+    "safra": "2026/27",
+    "valor": 267.45,
+    "tipo": "Reestimativa (dezembro)",
+    "fonte": "Fundecitrus, 10/12/2026",
+    "data": "10/12/2026",
+    "link": "https://www.fundecitrus.com.br/noticias/segunda-reestimativa-da-safra-de-laranja-2026-27-em-sp-e-mg-preve-producao-de-26745-milhoes-de-caixas/"
    }
   ],
   "queda": [
